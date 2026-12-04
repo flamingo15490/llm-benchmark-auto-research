@@ -1,0 +1,39 @@
+project: LLM Benchmark Auto Research
+timezone: Asia/Tokyo
+updated: '2026-12-04'
+deadline: '2027-01-10'
+authorized_scope_this_turn:
+- phase_2
+phase_0: completed
+phase_1: completed
+phase_2: completed_awaiting_human_review
+phase_3: not_started
+phase_4: requires_approved_experiment_plan
+phase_5: requires_human_topic_decision_and_approval
+topic_selected: false
+model_api_calls: 0
+local_model_runs: 0
+papers_and_official_evidence_records: 36
+benchmark_comparison_records: 36
+primary_domains_covered: 10
+current_report: to_human/phase_2_research_gap.md
+environment_report: to_human/phase_0_environment.md
+decision_log: to_human/decisions-needed.md
+search_log: literature/search-log.md
+research_roles:
+- literature
+- research_ideation
+- evaluation
+- critical_review
+phase_2_protocol: candidate-directions/phase_2_protocol.md
+next_action: 等待人类审核 D10、D01、D03 及实验批准，不执行模型调用
+continuity: manual_resume
+consecutive_cycles_without_material_findings: 0
+candidate_count: 11
+top_candidates:
+- D10
+- D01
+- D03
+killed_candidates:
+- D05
+- D09
